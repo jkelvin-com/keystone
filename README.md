@@ -1,6 +1,6 @@
 # Keystone
 
-Version v3.6.9.1
+Version v3.6.9.2
 
 Keystone is an agent skill that keeps each project in one folder: sources, notes, decisions, audit trail, handoff and final files. Any agent can resume from it. Type `/keystone` at any point, even halfway through a task, and the agent:
 
@@ -8,6 +8,10 @@ Keystone is an agent skill that keeps each project in one folder: sources, notes
 2. Finds or creates its folder, `Workings/<Project>/` (or wherever `KEYSTONE_ROOT` points).
 3. Moves the session's files in and updates `index.md`, `wiki/`, `IDEA.md`, `AUDIT-LOG.md` and `_handoff/`.
 4. Keeps following the folder protocol for the rest of the session, so a different account, model or tool can carry on with zero chat history.
+
+## Who keystones
+
+The keystone is never passed along. Whichever AI you ask to keystone does it itself, even when it delegates other work.
 
 ## Layout
 

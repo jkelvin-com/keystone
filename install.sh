@@ -1,5 +1,5 @@
 #!/usr/bin/env sh
-# Keystone skill installer, v3.6.9.1
+# Keystone skill installer, v3.6.9.2
 # Installs SKILL.md and PROTOCOL.md into ~/.claude/skills/keystone
 # Override the target with KEYSTONE_DIR, the source with KEYSTONE_SRC.
 set -eu
@@ -10,5 +10,5 @@ mkdir -p "$DIR"
 for f in SKILL.md PROTOCOL.md; do
   curl -fsSL "$SRC/$f" -o "$DIR/$f"
 done
-echo "Keystone v3.6.9.1 installed in $DIR"
+echo "Keystone v3.6.9.2 installed in $DIR"
 echo "Restart your agent, then type /keystone in any session."

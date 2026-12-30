@@ -1,4 +1,4 @@
-# Keystone folder protocol (v3.6.9.1)
+# Keystone folder protocol (v3.6.9.2)
 
 FOLDER: <absolute path of this project folder>
 
@@ -9,6 +9,7 @@ You are working in FOLDER and nowhere else. Follow this protocol for the whole s
 1. Make FOLDER your working directory before anything else. If you cannot get access, stop and say so.
 2. Every file you create, download or generate goes inside FOLDER. Nothing lives only in the chat, in /tmp, or in your memory. The one file you write outside FOLDER is the project list, INDEX.md, one level up.
 3. Use absolute paths in handoff and log files. Links between pages may be relative.
+4. Never pass the keystone along. Whichever agent the user asks to keystone does it itself. Do not delegate it or hand it to another agent, model or tool, even when other work is delegated.
 
 ## 2. Project files (plain markdown, in FOLDER, create them if missing)
 

@@ -1,7 +1,7 @@
 ---
 name: keystone
 description: Keep the current work session in one project folder (sources, wiki, story, audit log, handoff, final files) that any agent can resume from. Use when the user types /keystone, or says "keystone", "keystone this" or "keystone it", at any point in a session, including halfway through work or at the end.
-version: v3.6.9.1
+version: v3.6.9.2
 ---
 
 # Keystone
@@ -56,3 +56,4 @@ Keystone keeps a session's work in one project folder: sources, notes, decisions
 4. Blocked or failed: mark it blocked with the exact error and what was tried, then move on.
 5. After keystoning, keep following `_handoff/PROTOCOL.md` for the rest of the session: update the wiki, IDEA.md, AUDIT-LOG.md, index.md, STATUS, LOG and HANDOFF as you go, not only at the end.
 6. When the user says "handoff" or the session is ending, rewrite `HANDOFF.md` fully, clear stale doing rows in `STATUS.md`, close the session file and its INDEX line, and print `HANDOFF.md` in a code block.
+7. Never pass the keystone along. Whichever agent the user asks to keystone does it itself. Do not delegate it or hand it to another agent, model or tool, even when other work is delegated.
